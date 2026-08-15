@@ -1,3 +1,5 @@
+
+
 # Serverless Typescript Starter
 This project is used to be the starting point for Serverless Node development with Typescript.  
 
@@ -14,7 +16,7 @@ It includes the ability to run Lambda functions locally with `serverless-offline
 
 ## Debugging
 This project is using `VS Code` debugging functionalitty.
-* Run the service with `docker-compose up` command. By default it runs in the debug mode with `npm run debug:test`. This will expose the `5858` port from the container so we could attach to it and run tests in watch mode.
+* Run the service with `docker-compose up` command. By default it runs in the debug mode with `yarn run debug:test`. This will expose the `5858` port from the container so we could attach to it and run tests in watch mode.
 * Open the project in `VS Code`. In project root inside of `.vscode` folder there are `launch.json` configuration for launching and attaching to the Docker.
 * Open `Debug` section in `VS Code`, select `Attach to Docker` configuration and hit `Start Debugging`.
 
